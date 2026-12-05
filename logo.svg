@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="ax-bg" cx="50%" cy="28%" r="80%">
+      <stop offset="0" stop-color="#2c3350"/><stop offset="0.55" stop-color="#151a2b"/><stop offset="1" stop-color="#0a0d16"/>
+    </radialGradient>
+    <linearGradient id="ax-line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b79cff"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="ax-egg" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#9370db" stop-opacity="0.22"/><stop offset="1" stop-color="#9370db" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ax-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#ax-bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <path d="M32 8.5 C43.5 8.5 51 22 51 35.5 C51 48 42.5 56 32 56 C21.5 56 13 48 13 35.5 C13 22 20.5 8.5 32 8.5 Z" fill="url(#ax-egg)" stroke="url(#ax-line)" stroke-width="2.4"/>
+  <g filter="url(#ax-glow)" stroke="url(#ax-line)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M30 47 V40 M21.5 40 H37 M21.5 40 V25.5 M37 40 V33.5 M30.5 33.5 H43 M30.5 33.5 V20 M43 33.5 V27"/>
+  </g>
+  <g filter="url(#ax-glow)">
+    <circle cx="21.5" cy="24.5" r="2.7" fill="#c4b0ff"/>
+    <circle cx="30.5" cy="19" r="2.7" fill="#a5c8ff"/>
+    <circle cx="43" cy="26" r="2.7" fill="#67e8f9"/>
+    <circle cx="37" cy="33.5" r="1.9" fill="#e0e7ff"/>
+    <circle cx="30" cy="47.5" r="3.3" fill="#ffffff"/>
+  </g>
+</svg>
