@@ -45,12 +45,16 @@ Tap any group to zoom in and read its profile: key new trait, skull type, body l
     <td align="center"><img src="assets/screenshots/synapsida-dark.jpg" alt="Synapsida Cladogram, dark theme" width="100%"><br><sub><b>2 · Synapsida Cladogram · Dark</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screenshots/profile-card-light.jpg" alt="Profile Card, light theme" width="100%"><br><sub><b>3 · Profile Card · Light</b></sub></td>
-    <td align="center"><img src="assets/screenshots/profile-card-dark.jpg" alt="Profile Card, dark theme" width="100%"><br><sub><b>3 · Profile Card · Dark</b></sub></td>
+    <td align="center"><img src="assets/screenshots/node-profile-light.jpg" alt="Node Profile, light theme" width="100%"><br><sub><b>3 · Node Profile · Light</b></sub></td>
+    <td align="center"><img src="assets/screenshots/node-profile-dark.jpg" alt="Node Profile, dark theme" width="100%"><br><sub><b>3 · Node Profile · Dark</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screenshots/evolution-track-light.jpg" alt="Evolution Track, light theme" width="100%"><br><sub><b>4 · Evolution Track · Light</b></sub></td>
-    <td align="center"><img src="assets/screenshots/evolution-track-dark.jpg" alt="Evolution Track, dark theme" width="100%"><br><sub><b>4 · Evolution Track · Dark</b></sub></td>
+    <td align="center"><img src="assets/screenshots/profile-card-light.jpg" alt="Profile Card, light theme" width="100%"><br><sub><b>4 · Profile Card · Light</b></sub></td>
+    <td align="center"><img src="assets/screenshots/profile-card-dark.jpg" alt="Profile Card, dark theme" width="100%"><br><sub><b>4 · Profile Card · Dark</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/evolution-track-light.jpg" alt="Evolution Track, light theme" width="100%"><br><sub><b>5 · Evolution Track · Light</b></sub></td>
+    <td align="center"><img src="assets/screenshots/evolution-track-dark.jpg" alt="Evolution Track, dark theme" width="100%"><br><sub><b>5 · Evolution Track · Dark</b></sub></td>
   </tr>
 </table>
 
@@ -61,11 +65,12 @@ Tap any group to zoom in and read its profile: key new trait, skull type, body l
 | Feature | What You See | Tap to Explore |
 |---|---|---|
 | Two clades | Sauropsida and Synapsida as separate cladograms | Clade tabs |
-| Time scale | Era and period ribbons, ages in Mya, spacing proportional to real time | Tap a period; hover for the exact age |
-| Profile card | Image, names, status, age, classification, habitat, diet, ancestor, features | Tap any node or name |
+| Time scale | Era and period ribbons, ages in Mya, spacing proportional to real time, frame stretched to the full screen width | Tap a period; hover for the exact age |
+| Node profile | Side card beside the tree with the full image, names, status, age, classification, habitat, diet, ancestor and features; the tree frame makes room for it | Tap any node or name |
+| Profile card | Full-page profile with editable fields in Dev Mode | Full profile, or Profile Card button |
 | Key traits | A diamond on each branch where a new trait evolved | Tap a diamond |
 | Skull type | Anapsid, synapsid, diapsid, euryapsid or turtle skull with a short note | Profile card |
-| Body length | Representative genus on a 10 cm – 30 m ruler with a human mark | Profile card |
+| Body length | Representative genus on a 5 cm – 40 m log ruler with a human mark | Profile card |
 | Mass extinctions | End-Permian, End-Triassic and K–Pg lines | Tap a line |
 | Time ranges | Bars showing when each group lived | Time ranges button |
 | Evolution Track | The ancestral path of the selected group, the rest faded | Select a node, then Evolution Track |
@@ -85,6 +90,8 @@ Tap any group to zoom in and read its profile: key new trait, skull type, body l
 | Lock · Zoom · Reset | Unlock for wheel zoom and drag; zoom in or out; reset the view |
 | Compass | Show or hide the navigation controls |
 | Keyboard | Arrow keys pan; Esc closes the card |
+| Back to tree · Close | Close the node profile and return to the previous view |
+| © | Credits card |
 | Sun / Moon | Light or dark theme |
 | Gear (hold) | Dev Mode: move nodes and timeline pins, scale presets, edit data |
 | Paw | Spawn Mode: add, relabel or retime taxa |
@@ -123,9 +130,11 @@ Upload `index.html` to any static host: Cloudflare Workers/Pages, GitHub Pages o
 | Contributor | Role |
 |---|---|
 | Aditya Sai Prasad, M.Sc Agri Entomology (ASRB NET) | Concept and Science |
-| Claude Opus 5.5 | Development |
-| OpenAI Astra 6 | Image Generation |
+| Claude Opus 5.5 | Code Architecture |
+| OpenAI GPT Astra 6 | Image Assets |
 | Perplexity Sonar 2 | Scientific Reasoning |
+| GitHub | Repository Storage |
+| Cloudflare | Website Hosting |
 
 <details>
 <summary><b>Science notes</b></summary>
@@ -149,7 +158,26 @@ Body lengths are approximate values for the representative genus named on each c
 
 | Release | Title | Date |
 |---|---|---|
+| RC XII | Docked Node Profile and Credits | 6 Dec 2026 |
+| RC XI | Full-Width Frame and Clear Eras | 6 Dec 2026 |
+| RC X | Joystick, IBM Plex Sans and Assets | 5 Dec 2026 |
 | RC IX | Science Layers and Geological Time Scale | 5 Dec 2026 |
+
+Full history from RC I in [CHANGELOG.md](CHANGELOG.md).
+
+<details>
+<summary><b>RC XII notes</b></summary>
+
+| Change | Details |
+|---|---|
+| Docked node profile | On computer screens the tree frame shrinks beside the card instead of sliding under it |
+| Full images | Organism images are shown whole, not cropped |
+| Era labels | Lighter weight with wide letter spacing |
+| Image repair | Old saved sessions with outdated image addresses load from the current `assets/Evolution Assets/` folders |
+| Credits | © button at top right opens a glass credits card |
+| Legend | Moved to a button beside the layer controls; the tree frame grows taller in the freed space |
+
+</details>
 
 ---
 
